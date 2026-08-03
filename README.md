@@ -1,27 +1,31 @@
-# 📌 Zackery Fathi  
+# Hey, I'm Zackery 👋
 
-📍 **Location:** Michigan, USA  
-🔗 [LinkedIn](https://www.linkedin.com/in/zackery-fathi-433773268/) 
+I'm a software engineer from Michigan interested in **backend systems, distributed systems, and cloud infrastructure software**.
 
-👋 Hi, I'm Zackery Fathi, a Software Engineer passionate about building scalable backend systems and full-stack applications. I graduated with a Computer Science degree from the University of Michigan (Fall 2024) and have experience in **Python, C/C++, Go, React, PostgreSQL, and Docker**. 
+I currently work at SITA, where I contribute to a .NET-based identity platform and build automation around Azure infrastructure. I'm also completing my M.S. in Computer Science at Georgia Tech.
 
+Outside of work, I enjoy building systems-oriented projects and contributing to open source.
 
-🚀 **Currently, I'm building a web app where users guess Premier League players based on three hints, using Java Spring Boot, PostgreSQL, and React.**  
+## What I'm Working On
 
----
+- Contributing to **Quibble**, an open-source peer-to-peer chat application
+- Building CI/CD and PostgreSQL migration tooling for a Georgia Tech research dashboard
+- Learning more about distributed systems, networking, Linux, and Go
+- Exploring backend and infrastructure-focused software engineering
 
-## 🚀 Technologies & Tools  
+## A Few Projects
 
-- 💻 **Languages:** Python, C/C++, Go, JavaScript  
-- 🛠 **Backend:** Flask, FastAPI  
-- 🌐 **Frontend:** React, Vue.js, Bootstrap  
-- 🗄 **Databases:** PostgreSQL, SQLite  
-- ☁️ **DevOps:** Docker, AWS (EC2), DigitalOcean  
-- 📂 **Version Control:** Git, GitHub  
-- 🔍 **Testing:** PyTest 
+- **Distributed Key/Value Store** — fault-tolerant service built in Go using Paxos and sharding
+- **Multi-Threaded Web Proxy** — concurrent proxy and cache built in C
+- **Muscle Missions** — containerized Flask and React web application
 
----
+## Tools I Use
 
+`C#` `Python` `Go` `C` `C++` `PostgreSQL` `.NET` `Docker` `Azure` `Linux`
+
+## Find Me Elsewhere
+
+[LinkedIn](https://www.linkedin.com/in/zackery-fathi-433773268/) · [Email](mailto:zackeryfathi@gmail.com)
 <!--
 **zack-fathi/zack-fathi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
