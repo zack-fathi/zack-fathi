@@ -8,7 +8,7 @@ Outside of work, I enjoy building systems-oriented projects and contributing to 
 
 ## What I'm Working On
 
-- Contributing to **Quibble**, an open-source peer-to-peer chat application
+- Contributing to **(Quibble)[ https://codeberg.org/LTC-GT/Quibble]** on Codeberg, an open-source peer-to-peer chat application
 - Building CI/CD and PostgreSQL migration tooling for a Georgia Tech research dashboard
 - Learning more about distributed systems, networking, Linux, and Go
 - Exploring backend and infrastructure-focused software engineering
