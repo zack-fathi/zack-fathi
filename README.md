@@ -39,19 +39,27 @@ new technologies, and contributing to open source.
 
 ## Academic & Research Experience
 
-My graduate coursework focuses on operating systems, distributed
-systems, computer networks, and cloud computing.
+### Georgia Tech — M.S. in Computer Science
 
-I've worked on projects involving distributed file systems,
-multithreaded proxy and cache servers, virtual machine resource
-management, parallel computing, and Internet measurement.
+Specialization: Computing Systems
 
-I've also contributed to the Georgia Tech Educational Data Mining
-Lab, working on CI/CD automation and PostgreSQL database migration
-tooling for a cloud-based research dashboard.
+Selected academic projects:
 
-For a more detailed overview of my coursework and research, visit
-my [Georgia Tech GitHub](https://github.gatech.edu/zfathi6).
+- **Distributed Systems:** gRPC-based distributed file systems
+  and asynchronous RPC services.
+- **Operating Systems:** Multithreaded file servers, HTTP proxies,
+  shared-memory caching, and interprocess communication.
+- **Virtualization:** Dynamic CPU scheduling and memory management
+  using KVM and libvirt.
+- **Parallel Computing:** Synchronization barriers using MPI and OpenMP.
+- **Computer Networks:** Distributed routing algorithms, SDN firewalls,
+  BGP routing, and Internet measurement.
+
+### Georgia Tech Educational Data Mining Lab
+
+Contributed to a cloud-based research dashboard, working on CI/CD
+automation, PostgreSQL database migration tooling, and cloud
+infrastructure.
 
 ## Technologies & Tools
 
