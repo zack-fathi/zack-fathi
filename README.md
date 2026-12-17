@@ -1,42 +1,65 @@
 # Hey, I'm Zackery 👋
 
-I'm a software engineer from Michigan interested in **backend systems, distributed systems, and cloud infrastructure software**.
+I'm a software engineer from Michigan interested in **backend engineering,
+distributed systems, and cloud infrastructure software**.
 
-I currently work at SITA, where I contribute to a .NET-based identity platform and build automation around Azure infrastructure. I'm also completing my M.S. in Computer Science at Georgia Tech.
+I currently work at SITA, where I contribute to a .NET-based identity and
+access management platform and build cloud infrastructure automation in Azure.
 
-Outside of work, I enjoy building systems-oriented projects and contributing to open source.
+I'm also pursuing my M.S. in Computer Science at Georgia Tech, specializing
+in Computing Systems. I previously earned my B.S. in Computer Science
+from the University of Michigan.
 
-## What I'm Working On
+Outside of work, I enjoy building systems-oriented projects, exploring
+new technologies, and contributing to open source.
 
-- Contributing to [**Quibble**](https://codeberg.org/LTC-GT/Quibble) on Codeberg, an open-source peer-to-peer chat application
-- Building CI/CD and PostgreSQL migration tooling for a Georgia Tech research dashboard
-- Learning more about distributed systems, networking, Linux, and Go
-- Exploring backend and infrastructure-focused software engineering
+## Personal Projects
 
-## A Few Projects
+- **Toy Redis** — A Redis-inspired in-memory database written in Go,
+  featuring a concurrent TCP server, RESP protocol parsing, thread-safe
+  key-value and hash storage, and append-only file (AOF) persistence.
+- **Football Player Data Scraper** — A data ingestion tool that retrieves
+  football player information from the Transfermarkt API and stores it
+  in a database for a football trivia application.
+- **Muscle Missions** — A containerized full-stack web application
+  built with Flask and React.
 
-- **Distributed Key/Value Store** — fault-tolerant service built in Go using Paxos and sharding
-- **Multi-Threaded Web Proxy** — concurrent proxy and cache built in C
-- **Muscle Missions** — containerized Flask and React web application
+## Open Source
 
-## Tools I Use
+- [**Quibble**](https://codeberg.org/LTC-GT/Quibble) — Contributions
+  to an open-source peer-to-peer chat application.
+- [**soccerdata**](https://github.com/probberechts/soccerdata) —
+  Submitted a feature implementation for retrieving FotMob xGOT
+  statistics and extended the existing test suite
+  ([PR #823](https://github.com/probberechts/soccerdata/pull/823)).
+- [**transfermarkt-api**](https://github.com/felipeall/transfermarkt-api) —
+  Submitted a fix for API response validation failures caused by
+  missing player assist statistics
+  ([PR #101](https://github.com/felipeall/transfermarkt-api/pull/101)).
 
-`C#` `Python` `Go` `C` `C++` `PostgreSQL` `.NET` `Docker` `Azure` `Linux`
+## Academic & Research Experience
 
-## Find Me Elsewhere
+My graduate coursework focuses on operating systems, distributed
+systems, computer networks, and cloud computing.
 
-[LinkedIn](https://www.linkedin.com/in/zackery-fathi-433773268/) · [Email](mailto:zackeryfathi@gmail.com)
-<!--
-**zack-fathi/zack-fathi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I've worked on projects involving distributed file systems,
+multithreaded proxy and cache servers, virtual machine resource
+management, parallel computing, and Internet measurement.
 
-Here are some ideas to get you started:
+I've also contributed to the Georgia Tech Educational Data Mining
+Lab, working on CI/CD automation and PostgreSQL database migration
+tooling for a cloud-based research dashboard.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+For a more detailed overview of my coursework and research, visit
+my [Georgia Tech GitHub](https://github.gatech.edu/zfathi6).
+
+## Technologies & Tools
+
+**Languages:** C#, Go, Python, C, C++, SQL
+
+**Backend:** .NET, gRPC, REST APIs, Flask, PostgreSQL
+
+**Systems & Networking:** Linux, POSIX, TCP/IP, KVM, MPI, OpenMP
+
+**Cloud & Infrastructure:** Azure, Docker, Kubernetes, GitHub Actions,
+Azure DevOps
